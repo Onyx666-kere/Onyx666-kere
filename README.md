@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi, I'm Onyx 👋
 
-<!--
-**Onyx666-kere/Onyx666-kere** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Minecraft Server Developer yang fokus membangun server yang stabil, ringan (high TPS), dan aman—mulai dari setup awal sampai custom plugin.
 
-Here are some ideas to get you started:
+🛠️ Apa yang Aku Kerjakan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Custom Plugin Development: Fitur gameplay, GUI/menu, ekonomi, dan sistem modular (Paper / Purpur / Velocity).
+• Server Setup & Configuration: Setup Survival, Skyblock, Lifesteal, Minigames, hingga jaringan proxy (BungeeCord / Velocity).
+• Performance Optimization: Tuning paper.yml, purpur.yml, JVM flags (Aikar's / Generational ZGC), dan profiling Spark untuk menjaga TPS tetap 20.
+• Security & Anti-Exploit: Konfigurasi firewall/proxy, proteksi bot, dan mitigasi packet/crash exploit.
+
+⚙️ Tech Stack & Platform
+
+• Core / Proxy: Paper, Purpur, Folia, Velocity, BungeeCord
+• Development: Java, Maven/Gradle, Paper API, Adventure API, SQLite/MySQL
+• Tools: Spark Profiler, LuckPerms, Git, Linux VPS
+
+📫 Kontak & Portofolio
+
+• 🌐 Website: www.iamonyx.my.id
+• 📧 Email: fatihulhaqsa@gmail.com
